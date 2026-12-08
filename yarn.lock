@@ -4551,7 +4551,7 @@ __metadata:
     eslint: "npm:10.16.0"
     eslint-config-prettier: "npm:10.1.9"
     eslint-import-resolver-typescript: "npm:4.4.6"
-    eslint-plugin-import-x: "npm:4.18.1"
+    eslint-plugin-import-x: "npm:4.19.0"
     expect: "npm:30.5.2"
     globals: "npm:17.14.0"
     prettier: "npm:3.10.2"
@@ -7663,21 +7663,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-import-context@npm:^0.1.9":
-  version: 0.1.9
-  resolution: "eslint-import-context@npm:0.1.9"
-  dependencies:
-    get-tsconfig: "npm:^4.10.1"
-    stable-hash-x: "npm:^0.2.0"
-  peerDependencies:
-    unrs-resolver: ^1.0.0
-  peerDependenciesMeta:
-    unrs-resolver:
-      optional: true
-  checksum: 10c0/07851103443b70af681c5988e2702e681ff9b956e055e11d4bd9b2322847fa0d9e8da50c18fc7cb1165106b043f34fbd0384d7011c239465c4645c52132e56f3
-  languageName: node
-  linkType: hard
-
 "eslint-import-context@npm:^0.1.9 || ^0.2.2":
   version: 0.2.2
   resolution: "eslint-import-context@npm:0.2.2"
@@ -7733,31 +7718,34 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-import-x@npm:4.18.1":
-  version: 4.18.1
-  resolution: "eslint-plugin-import-x@npm:4.18.1"
+"eslint-plugin-import-x@npm:4.19.0":
+  version: 4.19.0
+  resolution: "eslint-plugin-import-x@npm:4.19.0"
   dependencies:
     "@typescript-eslint/types": "npm:^8.56.0"
     cjs-module-lexer: "npm:^2.2.1"
     comment-parser: "npm:^1.4.1"
     debug: "npm:^4.4.1"
     es-module-lexer: "npm:^3.0.3"
-    eslint-import-context: "npm:^0.1.9"
+    eslint-import-context: "npm:^0.1.9 || ^0.2.2"
     is-glob: "npm:^4.0.3"
-    minimatch: "npm:^9.0.3 || ^10.1.2 || ^11.0.1"
+    minimatch: "npm:^9.0.3 || ^10.1.2 || ^11.0.8"
     semver: "npm:^7.7.2"
     stable-hash-x: "npm:^0.2.0"
-    unrs-resolver: "npm:^1.9.2"
+    unrs-resolver: "npm:^1.13.0"
   peerDependencies:
+    "@typescript-eslint/parser": "*"
     "@typescript-eslint/utils": ^8.56.0
     eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
     eslint-import-resolver-node: "*"
   peerDependenciesMeta:
+    "@typescript-eslint/parser":
+      optional: true
     "@typescript-eslint/utils":
       optional: true
     eslint-import-resolver-node:
       optional: true
-  checksum: 10c0/a206b41f2b442bcc183d365e9d3f139eebf95cebee099c27dad85cad439c205976187e51e06e12f9e69ce80de2ba82e19b80497fe221ff0f0359f27b5c07127b
+  checksum: 10c0/04407cbee80427afc80ae50df766ba1f973593abb78da504d27e9c46df36f7b81f05da23b4ad4411c9c9645b8b75ee28d1fa3d4c7b9a34b4a86c9248e28d0e17
   languageName: node
   linkType: hard
 
@@ -8741,7 +8729,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"get-tsconfig@npm:^4.10.1, get-tsconfig@npm:^4.14.3":
+"get-tsconfig@npm:^4.14.3":
   version: 4.14.6
   resolution: "get-tsconfig@npm:4.14.6"
   dependencies:
@@ -11004,7 +10992,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:11.0.10, minimatch@npm:^11.0.1, minimatch@npm:^11.0.5, minimatch@npm:^9.0.3 || ^10.1.2 || ^11.0.1":
+"minimatch@npm:11.0.10, minimatch@npm:^11.0.1, minimatch@npm:^11.0.5, minimatch@npm:^9.0.3 || ^10.1.2 || ^11.0.8":
   version: 11.0.10
   resolution: "minimatch@npm:11.0.10"
   dependencies:
@@ -13935,7 +13923,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"unrs-resolver@npm:1.13.0, unrs-resolver@npm:^1.12.1, unrs-resolver@npm:^1.13.0, unrs-resolver@npm:^1.9.2":
+"unrs-resolver@npm:1.13.0, unrs-resolver@npm:^1.12.1, unrs-resolver@npm:^1.13.0":
   version: 1.13.0
   resolution: "unrs-resolver@npm:1.13.0"
   dependencies:
