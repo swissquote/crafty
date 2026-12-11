@@ -3252,24 +3252,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rspack/binding-darwin-arm64@npm:2.3.3":
-  version: 2.3.3
-  resolution: "@rspack/binding-darwin-arm64@npm:2.3.3"
-  conditions: os=darwin & cpu=arm64
-  languageName: node
-  linkType: hard
-
 "@rspack/binding-darwin-arm64@npm:2.3.6":
   version: 2.3.6
   resolution: "@rspack/binding-darwin-arm64@npm:2.3.6"
   conditions: os=darwin & cpu=arm64
-  languageName: node
-  linkType: hard
-
-"@rspack/binding-darwin-x64@npm:2.3.3":
-  version: 2.3.3
-  resolution: "@rspack/binding-darwin-x64@npm:2.3.3"
-  conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
@@ -3280,24 +3266,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rspack/binding-linux-arm64-gnu@npm:2.3.3":
-  version: 2.3.3
-  resolution: "@rspack/binding-linux-arm64-gnu@npm:2.3.3"
-  conditions: os=linux & cpu=arm64 & libc=glibc
-  languageName: node
-  linkType: hard
-
 "@rspack/binding-linux-arm64-gnu@npm:2.3.6":
   version: 2.3.6
   resolution: "@rspack/binding-linux-arm64-gnu@npm:2.3.6"
   conditions: os=linux & cpu=arm64 & libc=glibc
-  languageName: node
-  linkType: hard
-
-"@rspack/binding-linux-arm64-musl@npm:2.3.3":
-  version: 2.3.3
-  resolution: "@rspack/binding-linux-arm64-musl@npm:2.3.3"
-  conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
@@ -3308,24 +3280,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rspack/binding-linux-ppc64-gnu@npm:2.3.3":
-  version: 2.3.3
-  resolution: "@rspack/binding-linux-ppc64-gnu@npm:2.3.3"
-  conditions: os=linux & cpu=ppc64 & libc=glibc
-  languageName: node
-  linkType: hard
-
 "@rspack/binding-linux-ppc64-gnu@npm:2.3.6":
   version: 2.3.6
   resolution: "@rspack/binding-linux-ppc64-gnu@npm:2.3.6"
   conditions: os=linux & cpu=ppc64 & libc=glibc
-  languageName: node
-  linkType: hard
-
-"@rspack/binding-linux-riscv64-gnu@npm:2.3.3":
-  version: 2.3.3
-  resolution: "@rspack/binding-linux-riscv64-gnu@npm:2.3.3"
-  conditions: os=linux & cpu=riscv64 & libc=glibc
   languageName: node
   linkType: hard
 
@@ -3336,24 +3294,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rspack/binding-linux-riscv64-musl@npm:2.3.3":
-  version: 2.3.3
-  resolution: "@rspack/binding-linux-riscv64-musl@npm:2.3.3"
-  conditions: os=linux & cpu=riscv64 & libc=musl
-  languageName: node
-  linkType: hard
-
 "@rspack/binding-linux-riscv64-musl@npm:2.3.6":
   version: 2.3.6
   resolution: "@rspack/binding-linux-riscv64-musl@npm:2.3.6"
   conditions: os=linux & cpu=riscv64 & libc=musl
-  languageName: node
-  linkType: hard
-
-"@rspack/binding-linux-s390x-gnu@npm:2.3.3":
-  version: 2.3.3
-  resolution: "@rspack/binding-linux-s390x-gnu@npm:2.3.3"
-  conditions: os=linux & cpu=s390x & libc=glibc
   languageName: node
   linkType: hard
 
@@ -3364,13 +3308,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rspack/binding-linux-x64-gnu@npm:2.3.3":
-  version: 2.3.3
-  resolution: "@rspack/binding-linux-x64-gnu@npm:2.3.3"
-  conditions: os=linux & cpu=x64 & libc=glibc
-  languageName: node
-  linkType: hard
-
 "@rspack/binding-linux-x64-gnu@npm:2.3.6":
   version: 2.3.6
   resolution: "@rspack/binding-linux-x64-gnu@npm:2.3.6"
@@ -3378,28 +3315,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rspack/binding-linux-x64-musl@npm:2.3.3":
-  version: 2.3.3
-  resolution: "@rspack/binding-linux-x64-musl@npm:2.3.3"
-  conditions: os=linux & cpu=x64 & libc=musl
-  languageName: node
-  linkType: hard
-
 "@rspack/binding-linux-x64-musl@npm:2.3.6":
   version: 2.3.6
   resolution: "@rspack/binding-linux-x64-musl@npm:2.3.6"
   conditions: os=linux & cpu=x64 & libc=musl
-  languageName: node
-  linkType: hard
-
-"@rspack/binding-wasm32-wasi@npm:2.3.3":
-  version: 2.3.3
-  resolution: "@rspack/binding-wasm32-wasi@npm:2.3.3"
-  dependencies:
-    "@emnapi/core": "npm:2.0.0-beta.3"
-    "@emnapi/runtime": "npm:2.0.0-beta.3"
-    "@napi-rs/wasm-runtime": "npm:1.2.7"
-  conditions: cpu=wasm32
   languageName: node
   linkType: hard
 
@@ -3414,24 +3333,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rspack/binding-win32-arm64-msvc@npm:2.3.3":
-  version: 2.3.3
-  resolution: "@rspack/binding-win32-arm64-msvc@npm:2.3.3"
-  conditions: os=win32 & cpu=arm64
-  languageName: node
-  linkType: hard
-
 "@rspack/binding-win32-arm64-msvc@npm:2.3.6":
   version: 2.3.6
   resolution: "@rspack/binding-win32-arm64-msvc@npm:2.3.6"
   conditions: os=win32 & cpu=arm64
-  languageName: node
-  linkType: hard
-
-"@rspack/binding-win32-ia32-msvc@npm:2.3.3":
-  version: 2.3.3
-  resolution: "@rspack/binding-win32-ia32-msvc@npm:2.3.3"
-  conditions: os=win32 & cpu=ia32
   languageName: node
   linkType: hard
 
@@ -3442,68 +3347,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rspack/binding-win32-x64-msvc@npm:2.3.3":
-  version: 2.3.3
-  resolution: "@rspack/binding-win32-x64-msvc@npm:2.3.3"
-  conditions: os=win32 & cpu=x64
-  languageName: node
-  linkType: hard
-
 "@rspack/binding-win32-x64-msvc@npm:2.3.6":
   version: 2.3.6
   resolution: "@rspack/binding-win32-x64-msvc@npm:2.3.6"
   conditions: os=win32 & cpu=x64
-  languageName: node
-  linkType: hard
-
-"@rspack/binding@npm:2.3.3":
-  version: 2.3.3
-  resolution: "@rspack/binding@npm:2.3.3"
-  dependencies:
-    "@rspack/binding-darwin-arm64": "npm:2.3.3"
-    "@rspack/binding-darwin-x64": "npm:2.3.3"
-    "@rspack/binding-linux-arm64-gnu": "npm:2.3.3"
-    "@rspack/binding-linux-arm64-musl": "npm:2.3.3"
-    "@rspack/binding-linux-ppc64-gnu": "npm:2.3.3"
-    "@rspack/binding-linux-riscv64-gnu": "npm:2.3.3"
-    "@rspack/binding-linux-riscv64-musl": "npm:2.3.3"
-    "@rspack/binding-linux-s390x-gnu": "npm:2.3.3"
-    "@rspack/binding-linux-x64-gnu": "npm:2.3.3"
-    "@rspack/binding-linux-x64-musl": "npm:2.3.3"
-    "@rspack/binding-wasm32-wasi": "npm:2.3.3"
-    "@rspack/binding-win32-arm64-msvc": "npm:2.3.3"
-    "@rspack/binding-win32-ia32-msvc": "npm:2.3.3"
-    "@rspack/binding-win32-x64-msvc": "npm:2.3.3"
-  dependenciesMeta:
-    "@rspack/binding-darwin-arm64":
-      optional: true
-    "@rspack/binding-darwin-x64":
-      optional: true
-    "@rspack/binding-linux-arm64-gnu":
-      optional: true
-    "@rspack/binding-linux-arm64-musl":
-      optional: true
-    "@rspack/binding-linux-ppc64-gnu":
-      optional: true
-    "@rspack/binding-linux-riscv64-gnu":
-      optional: true
-    "@rspack/binding-linux-riscv64-musl":
-      optional: true
-    "@rspack/binding-linux-s390x-gnu":
-      optional: true
-    "@rspack/binding-linux-x64-gnu":
-      optional: true
-    "@rspack/binding-linux-x64-musl":
-      optional: true
-    "@rspack/binding-wasm32-wasi":
-      optional: true
-    "@rspack/binding-win32-arm64-msvc":
-      optional: true
-    "@rspack/binding-win32-ia32-msvc":
-      optional: true
-    "@rspack/binding-win32-x64-msvc":
-      optional: true
-  checksum: 10c0/0fcf895c3f2fc26ad5f5d410beeedf5fc01e2f0e589c33a72baaf52d95472314e1a05972a1465437e56261fbfb2a6042fd6fb5cedeb03b0af68f17b848344c97
   languageName: node
   linkType: hard
 
@@ -3558,24 +3405,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rspack/core@npm:2.3.3":
-  version: 2.3.3
-  resolution: "@rspack/core@npm:2.3.3"
-  dependencies:
-    "@rspack/binding": "npm:2.3.3"
-  peerDependencies:
-    "@module-federation/runtime-tools": ^0.24.1 || ^2.0.0
-    "@swc/helpers": ^0.5.23
-  peerDependenciesMeta:
-    "@module-federation/runtime-tools":
-      optional: true
-    "@swc/helpers":
-      optional: true
-  checksum: 10c0/7b38168dcb9f994dea9b00771e7e831a9b70ed8003a1bc4c3bcd55152b0a95c40b9065d5be1495202361c5d376d5fe5672ac816a2c0764c1e5e6c140179e31ff
-  languageName: node
-  linkType: hard
-
-"@rspack/core@npm:~2.3.6":
+"@rspack/core@npm:2.3.6, @rspack/core@npm:~2.3.6":
   version: 2.3.6
   resolution: "@rspack/core@npm:2.3.6"
   dependencies:
@@ -4462,7 +4292,7 @@ __metadata:
   resolution: "@swissquote/crafty-runner-rspack@workspace:packages/crafty-runner-rspack"
   dependencies:
     "@rsdoctor/rspack-plugin": "npm:1.6.5"
-    "@rspack/core": "npm:2.3.3"
+    "@rspack/core": "npm:2.3.6"
     "@swissquote/crafty": "npm:1.31.0"
     "@swissquote/crafty-commons": "npm:1.31.0"
     "@swissquote/crafty-preset-terser": "npm:1.31.0"
