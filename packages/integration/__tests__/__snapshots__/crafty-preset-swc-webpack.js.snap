@@ -182,6 +182,7 @@ function _define_property(obj, key, value) {
 
     return obj;
 }
+;
 
 ;// ./js/Component.js
 
@@ -199,7 +200,7 @@ class MyComponent extends React.Component {
         });
     }
 }
-/* global React */
+/* global React */ ;
 
 ;// ./js/script.js
 
@@ -213,6 +214,7 @@ class newStuff {
         console.log("init class");
     }
 }
+;
 
 /******/ 	return __webpack_exports__;
 /******/ })()
@@ -334,8 +336,8 @@ asset myBundle.min.js ___ KiB [emitted] [minimized] (name: default)
   sourceMap myBundle.min.js.map ___ KiB [emitted] [dev] (auxiliary name: default)
 Entrypoint default ___ KiB (___ KiB) = myBundle.min.js 1 auxiliary asset
 chunk (runtime: default) myBundle.min.js (default) ___ KiB (javascript) ___ KiB (runtime) [entry] [rendered]
-  runtime modules ___ KiB 4 modules
   dependent modules ___ KiB [dependent] 1 module
+  runtime modules ___ KiB 1 module
   ./js/script.js ___ KiB [built] [code generated]
 
   Compiled successfully!
@@ -349,7 +351,7 @@ chunk (runtime: default) myBundle.min.js (default) ___ KiB (javascript) ___ KiB 
 `;
 
 exports[`Enables the React Compiler 2`] = `
-"!function(e,t){if("object"==typeof exports&&"object"==typeof module)module.exports=t(require("react/compiler-runtime"));else if("function"==typeof define&&define.amd)define(["react/compiler-runtime"],t);else{var r="object"==typeof exports?t(require("react/compiler-runtime")):t(e["react/compiler-runtime"]);for(var n in r)("object"==typeof exports?exports:e)[n]=r[n]}}(self,function(e){return function(){"use strict";var t={952:function(t){t.exports=e}},r={};function n(e){var o=r[e];if(void 0!==o)return o.exports;var u=r[e]={exports:{}};return t[e](u,u.exports,n),u.exports}n.n=function(e){var t=e&&e.__esModule?function(){return e.default}:function(){return e};return n.d(t,{a:t}),t},n.d=function(e,t){for(var r in t)n.o(t,r)&&!n.o(e,r)&&Object.defineProperty(e,r,{enumerable:!0,get:t[r]})},n.o=function(e,t){return Object.prototype.hasOwnProperty.call(e,t)},n.r=function(e){"u">typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})};var o={};n.r(o);var u=n(952);function c(e){return React.createElement("li",{key:e},e)}return o.default=function(e){let t,r,n,o,i=(0,u.c)(9),{name:l,items:f}=e;return i[0]!==l?(t=React.createElement("h1",null,"Hello ",l),i[0]=l,i[1]=t):t=i[1],i[2]!==f?(r=f.map(c),i[2]=f,i[3]=r):r=i[3],i[4]!==r?(n=React.createElement("ul",null,r),i[4]=r,i[5]=n):n=i[5],i[6]!==t||i[7]!==n?(o=React.createElement("div",null,t,n),i[6]=t,i[7]=n,i[8]=o):o=i[8],o},o}()});
+"!function(e,t){if("object"==typeof exports&&"object"==typeof module)module.exports=t(require("react/compiler-runtime"));else if("function"==typeof define&&define.amd)define(["react/compiler-runtime"],t);else{var r="object"==typeof exports?t(require("react/compiler-runtime")):t(e["react/compiler-runtime"]);for(var o in r)("object"==typeof exports?exports:e)[o]=r[o]}}(self,function(e){return function(){"use strict";var t={952:function(t){t.exports=e}},r={};function o(e){var n=r[e];if(void 0!==n)return n.exports;var i=r[e]={exports:{}};return t[e](i,i.exports,o),i.exports}o.r=function(e){"u">typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})};var n={};o.r(n);var i=o(952);function u(e){return React.createElement("li",{key:e},e)}return n.default=function(e){let t,r,o,n,c=(0,i.c)(9),{name:l,items:a}=e;return c[0]!==l?(t=React.createElement("h1",null,"Hello ",l),c[0]=l,c[1]=t):t=c[1],c[2]!==a?(r=a.map(u),c[2]=a,c[3]=r):r=c[3],c[4]!==r?(o=React.createElement("ul",null,r),c[4]=r,c[5]=o):o=c[5],c[6]!==t||c[7]!==o?(n=React.createElement("div",null,t,o),c[6]=t,c[7]=o,c[8]=n):n=c[8],n},n}()});
 //# sourceMappingURL=myBundle.min.js.map"
 `;
 
