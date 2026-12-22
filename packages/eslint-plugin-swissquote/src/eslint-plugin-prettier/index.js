@@ -156,7 +156,11 @@ const eslintPluginPrettier = {
             /**
              * @type {{}}
              */
-            const eslintPrettierOptions = context.options[0] || {};
+            const eslintPrettierOptions = {
+              // Options from crafty.config.js, rule options take precedence
+              ...context.settings?.["formatting/prettier"],
+              ...context.options[0]
+            };
 
             const mode =
               (context.settings && context.settings["formatting/mode"]) ||

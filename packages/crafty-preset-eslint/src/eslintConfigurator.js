@@ -86,6 +86,13 @@ async function toESLintConfig(crafty, config = {}, source = "plugin") {
 
   // Override from default config if it exists
   if (crafty) {
+    // Pass Prettier options from crafty.config.js to the `prettier/prettier` rule.
+    // `overrides` are removed as `prettier.format()` doesn't support them.
+    const { overrides, ...prettierOptions } = crafty.config.prettier || {};
+    configs.push({
+      settings: { "formatting/prettier": prettierOptions }
+    });
+
     // Apply overrides to clean up configuration
     crafty.loadedPresets
       .filter(preset => preset.implements("eslint"))
