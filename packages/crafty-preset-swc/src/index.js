@@ -3,10 +3,7 @@ const path = require("node:path");
 const MODULES = path.join(__dirname, "..", "node_modules");
 
 module.exports = {
-  presets: [
-    require.resolve("@swissquote/crafty-preset-eslint"),
-    require.resolve("@swissquote/crafty-preset-terser")
-  ],
+  presets: [require.resolve("@swissquote/crafty-preset-eslint")],
   defaultConfig(/* config */) {
     return {
       bundleTypes: { js: "js" }

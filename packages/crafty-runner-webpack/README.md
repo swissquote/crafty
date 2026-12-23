@@ -8,7 +8,7 @@ be the most efficient possible for production.
 ## Features
 
 - Bundle your JavaScript using EcmaScript 2015 imports or commonjs imports
-- Your code is Uglified after compilation.
+- Your code is minified with SWC after compilation (the `terser` option of `crafty.config.js` does not apply here).
 - Configurable output formats
 - Watch mode, re-compiles your files on changes
 - Analyze your bundles with `--analyze` which will create a stats file next to the generated JavaScript

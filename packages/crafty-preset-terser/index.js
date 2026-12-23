@@ -1,7 +1,8 @@
 module.exports = {
   defaultConfig(/*config*/) {
     return {
-      // Pass options to Terser, used by all runners
+      // Pass options to Terser. Only used by gulp builds of crafty-preset-babel,
+      // webpack and Rspack bundles are minified with SWC and ignore this option.
       // We disable most of the compress options as they account for most of the
       // compilation time but only a small amount of the actual size win.
       // whitespace removal and symbol mangling account for around 95% of the size reduction.
