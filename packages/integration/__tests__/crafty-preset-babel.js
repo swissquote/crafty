@@ -246,6 +246,18 @@ test("Lints JavaScript using command, recommended preset", async () => {
   expect(testUtils.exists(cwd, "dist/js/myBundle.min.js.map")).toBeFalsy();
 });
 
+test("Lints JavaScript using command, applies prettier options from crafty.config.js", async () => {
+  const cwd = await testUtils.getCleanFixtures(
+    "crafty-preset-babel/lints-prettier-config"
+  );
+
+  const result = await testUtils.run(["jsLint", "js/**/*.js"], cwd);
+
+  // The 85 characters line is valid with `printWidth: 120`
+  expect(result.stdall).not.toContain("prettier/prettier");
+  expect(result.status).toBe(0);
+});
+
 test("Lints JavaScript using command, explicit configuration", async () => {
   const cwd = await testUtils.getCleanFixtures("crafty-preset-babel/lints");
 
