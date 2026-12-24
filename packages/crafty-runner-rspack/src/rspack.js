@@ -203,10 +203,9 @@ module.exports = async function configureRspack(crafty, bundle, serverPort) {
   const destination =
     config.destination_js + (bundle.directory ? `/${bundle.directory}` : "");
 
-  // Automatically use the most up-to-date syntax by leveraging Browerslist
-  // TODO :: this feature doesn't work yet as IE 11 is detected as supporting ES6 which is incorrect
-  //chain.set("target", `browserslist:${config.browsers}`);
-  chain.set("target", ["web", "es5"]);
+  // Use the same browsers as the transpiler so that Rspack's runtime code
+  // and the minifier use the most up-to-date syntax the browsers support
+  chain.set("target", `browserslist:${config.browsers}`);
 
   chain.output
     .path(absolutePath(destination)) // The build folder.
@@ -228,6 +227,7 @@ module.exports = async function configureRspack(crafty, bundle, serverPort) {
 
   // Minimization is enabled only in production but we still
   // define it here in case someone needs to minify in development.
+  // The target ECMAScript version is derived from the browserslist `target`.
   chain.optimization
     .minimizer("swc")
     .init(
@@ -235,8 +235,10 @@ module.exports = async function configureRspack(crafty, bundle, serverPort) {
     )
     .use(require("@rspack/core"), [
       {
-        compress: true,
-        mangle: true
+        minimizerOptions: {
+          compress: true,
+          mangle: true
+        }
       }
     ]);
 
