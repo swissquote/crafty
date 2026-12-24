@@ -263,8 +263,8 @@
 <tr>
 <td><code>terser</code></td>
 <td>See below</td>
-<td>Configure the compression level of your JavaScript assets.</td>
-<td><code>crafty-preset-terser</code></td>
+<td>Configure the compression of JavaScript assets built with Gulp by <code>crafty-preset-babel</code>.</td>
+<td><code>crafty-preset-babel</code></td>
 </tr>
 </tbody>
 </table>
@@ -284,9 +284,16 @@ needs to add to the CSS file.</p>
 we have seen across all Swissquote Platforms.</p>
 <p>If you want a different list, you can override those defaults using any valid <a href="https://github.com/browserslist/browserslist#queries" class="Link--external" rel="noopener noreferrer">Browserslist query source</a></p>
 <h3><a id="terser-javascript-compression" href="#terser-javascript-compression" class="Permalink" aria-hidden="true" tabindex="-1" title="Permalink">#</a><code>terser</code> : JavaScript compression</h3>
-<p>Default: <code>{ compress: true, sourceMap: true }</code></p>
-<p>By default, we compress our JavaScript with safe parameters. If you wish, you can
-go further and enable more advanced compression techniques.</p>
+<p>Default: a fast minification profile, see <a href="https://github.com/swissquote/crafty/blob/master/packages/crafty-preset-terser/index.js" class="Link--external" rel="noopener noreferrer"><code>crafty-preset-terser</code></a></p>
+<blockquote>
+<p>This option applies to <code>crafty-preset-babel</code> builds with <strong>Gulp</strong>, nothing else.
+Bundles built with <strong>Webpack</strong> or <strong>Rspack</strong> are minified with SWC using fixed
+options; setting <code>terser</code> has no effect on them.</p>
+</blockquote>
+<p>By default, we enable the compression options that give the biggest size
+wins for the least compilation time (whitespace removal and symbol mangling
+account for most of the size reduction). If you wish, you can go further and
+enable more advanced compression techniques.</p>
 <p><a href="https://github.com/terser/terser#minify-options" class="Link--external" rel="noopener noreferrer">Terser’s documentation</a> has all the details on its options.</p>
 <h3><a id="stylelint-pattern-which-files-to-lint" href="#stylelint-pattern-which-files-to-lint" class="Permalink" aria-hidden="true" tabindex="-1" title="Permalink">#</a><code>stylelint_pattern</code>: Which files to lint</h3>
 <p>Default: <code>[&quot;css/**/*.scss&quot;, &quot;css/**/*.css&quot;, &quot;!*.min.css&quot;, &quot;!**/vendor/**/*.scss&quot;, &quot;!**/vendor/**/*.css&quot;, &quot;!**/vendor/*.scss&quot;, &quot;!**/vendor/*.css&quot;]</code></p>
