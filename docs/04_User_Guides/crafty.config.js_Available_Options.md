@@ -19,7 +19,7 @@ All the options in `crafty.config.js` apart from your bundles in the `js` and
 | `stylelint`                | Swissquote CSS Guideline         | This defines the rules for all CSS source files, it contains the naming conventions                                  | `crafty-preset-postcss`                                |
 | `stylelint_legacy`         | Swissquote CSS Guideline         | This defines the rules for all CSS source files, it contains the base formatting rules and best practices            | `crafty-preset-postcss`                                |
 | `stylelint_pattern`        | See Below                        | Define the file types you want to target when linting CSS files.                                                     | `crafty-preset-postcss`                                |
-| `terser`                   | See below                        | Configure the compression level of your JavaScript assets.                                                           | `crafty-preset-terser`                                 |
+| `terser`                   | See below                        | Configure the compression of JavaScript assets built with Gulp by `crafty-preset-babel`.                             | `crafty-preset-babel`                                  |
 
 ### `destination`
 
@@ -48,10 +48,16 @@ If you want a different list, you can override those defaults using any valid [B
 
 ### `terser` : JavaScript compression
 
-Default: `{ compress: true, sourceMap: true }`
+Default: a fast minification profile, see [`crafty-preset-terser`](https://github.com/swissquote/crafty/blob/master/packages/crafty-preset-terser/index.js)
 
-By default, we compress our JavaScript with safe parameters. If you wish, you can
-go further and enable more advanced compression techniques.
+> This option applies to `crafty-preset-babel` builds with **Gulp**, nothing else.
+> Bundles built with **Webpack** or **Rspack** are minified with SWC using fixed
+> options; setting `terser` has no effect on them.
+
+By default, we enable the compression options that give the biggest size
+wins for the least compilation time (whitespace removal and symbol mangling
+account for most of the size reduction). If you wish, you can go further and
+enable more advanced compression techniques.
 
 [Terser's documentation](https://github.com/terser/terser#minify-options) has all the details on its options.
 

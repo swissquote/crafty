@@ -3,7 +3,6 @@ const hasOwnProperty = Object.prototype.hasOwnProperty;
 const generateTask = require("./rspack_runtime");
 
 module.exports = {
-  presets: [require.resolve("@swissquote/crafty-preset-terser")],
   defaultConfig() {
     return {
       // Declare the Js bundle type here as well as we could use Rspack without SWC or Babel
