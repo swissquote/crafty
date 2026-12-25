@@ -22,7 +22,7 @@
 ## Features
 
 `@swissquote/crafty-preset-swc` is able to configure **SWC** with **Webpack**.
-This preset also supports **Gulp** but in this case it concatenates and minifies the files, it doesn't resolve imports.
+This preset also supports **Gulp** but in this case it only transpiles and, optionally, concatenates the files. It doesn't resolve imports or minify the output.
 
 [Read more](./05_crafty-preset-babel/JavaScript_Features.md)
 

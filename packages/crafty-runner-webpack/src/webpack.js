@@ -224,10 +224,9 @@ module.exports = async function(crafty, bundle, webpackPort) {
   const destination =
     config.destination_js + (bundle.directory ? `/${bundle.directory}` : "");
 
-  // Automatically use the most up-to-date syntax by leveraging Browerslist
-  // TODO :: this feature doesn't work yet as IE 11 is detected as supporting ES6 which is incorrect
-  //chain.set("target", `browserslist:${config.browsers}`);
-  chain.set("target", ["web", "es5"]);
+  // Use the same browsers as the transpiler so that webpack's runtime code
+  // and the minifier use the most up-to-date syntax the browsers support
+  chain.set("target", `browserslist:${config.browsers}`);
 
   chain.output
     .path(absolutePath(destination)) // The build folder.
@@ -244,14 +243,18 @@ module.exports = async function(crafty, bundle, webpackPort) {
 
   // Minimization is enabled only in production but we still
   // define it here in case someone needs to minify in development.
-  chain.optimization
-    .minimizer("swc")
-    .use(path.resolve(__dirname, "SwcOptimize.js"), [
-      {
+  // The target ECMAScript version is derived from `output.environment`,
+  // which webpack computes from the browserslist `target`.
+  const MinimizerPlugin = require("minimizer-webpack-plugin");
+  chain.optimization.minimizer("swc").use(MinimizerPlugin, [
+    {
+      minify: MinimizerPlugin.swcMinify,
+      minimizerOptions: {
         compress: true,
         mangle: true
       }
-    ]);
+    }
+  ]);
 
   if (crafty.getEnvironment() === "production") {
     // Don't emit files if an error occured (forces to check what the error is)

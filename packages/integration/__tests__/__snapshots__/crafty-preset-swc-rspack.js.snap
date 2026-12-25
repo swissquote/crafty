@@ -56,7 +56,7 @@ chunk (runtime: default) myBundle.min.js (default) ___ KiB (javascript) ___ KiB 
 `;
 
 exports[`Compiles JavaScript 2`] = `
-"!function(e,t){if("object"==typeof exports&&"object"==typeof module)module.exports=t();else if("function"==typeof define&&define.amd)define([],t);else{var o=t();for(var n in o)("object"==typeof exports?exports:e)[n]=o[n]}}(self,function(){return function(){"use strict";var e={};e.d=function(t,o,n){var r=function(o,n){for(var r in o)if(e.o(o,r)&&!e.o(t,r)){var i={enumerable:!0};i[n]=o[r],Object.defineProperty(t,r,i)}};r(o,"get"),r(n,"value")},e.o=function(e,t){return Object.prototype.hasOwnProperty.call(e,t)},e.r=function(e){"u">typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})};var t={};e.r(t),e.d(t,{default:function(){return n}});class o extends React.Component{handleClick=()=>{this.setState({hey:!0})};render(){return React.createElement("div",{onClick:this.handleClick},"Hey ",this.state.hey)}}class n{constructor(){console.log("init class")}method(){console.log(o)}}return t}()});
+"!function(e,t){if("object"==typeof exports&&"object"==typeof module)module.exports=t();else if("function"==typeof define&&define.amd)define([],t);else{var o=t();for(var r in o)("object"==typeof exports?exports:e)[r]=o[r]}}(globalThis,()=>(()=>{"use strict";var e={};e.d=(t,o,r)=>{var l=(o,r)=>{for(var l in o)e.o(o,l)&&!e.o(t,l)&&Object.defineProperty(t,l,{enumerable:!0,[r]:o[l]})};l(o,"get"),l(r,"value")},e.o=(e,t)=>Object.prototype.hasOwnProperty.call(e,t),e.r=e=>{Object.defineProperties(e,{[Symbol.toStringTag]:{value:"Module"},__esModule:{value:!0}})};var t={};e.r(t),e.d(t,{default:()=>r});class o extends React.Component{handleClick=()=>{this.setState({hey:!0})};render(){return React.createElement("div",{onClick:this.handleClick},"Hey ",this.state.hey)}}class r{constructor(){console.log("init class")}method(){console.log(o)}}return t})());
 //# sourceMappingURL=myBundle.min.js.map"
 `;
 
@@ -87,7 +87,7 @@ chunk (runtime: default) myBundle.min.js (default) ___ KiB (javascript) ___ KiB 
 `;
 
 exports[`Compiles JavaScript with externals 2`] = `
-"!function(e,t){if("object"==typeof exports&&"object"==typeof module)module.exports=t(require("somelibrary/thing/stuff"));else if("function"==typeof define&&define.amd)define(["somelibrary/thing/stuff"],t);else{var r="object"==typeof exports?t(require("somelibrary/thing/stuff")):t(e["somelibrary/thing/stuff"]);for(var o in r)("object"==typeof exports?exports:e)[o]=r[o]}}(self,function(e){return function(){"use strict";var t={173:function(t){t.exports=e}},r={};function o(e){var n=r[e];if(void 0!==n)return n.exports;var i=r[e]={exports:{}};return t[e](i,i.exports,o),i.exports}o.n=function(e){var t=e&&e.__esModule?function(){return e.default}:function(){return e};return o.d(t,{a:t}),t},o.d=function(e,t,r){var n=function(t,r){for(var n in t)if(o.o(t,n)&&!o.o(e,n)){var i={enumerable:!0};i[r]=t[n],Object.defineProperty(e,n,i)}};n(t,"get"),n(r,"value")},o.o=function(e,t){return Object.prototype.hasOwnProperty.call(e,t)},o.r=function(e){"u">typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})};var n={};return!function(){o.r(n),o.d(n,{default:function(){return i}});var e=o(173),t=o.n(e);class r extends React.Component{handleClick=()=>{this.setState({hey:!0})};render(){return React.createElement("div",{onClick:this.handleClick},"Hey ",this.state.hey)}}class i{constructor(){console.log("init class")}method(){console.log(r,t())}}}(),n}()});
+"!function(e,t){if("object"==typeof exports&&"object"==typeof module)module.exports=t(require("somelibrary/thing/stuff"));else if("function"==typeof define&&define.amd)define(["somelibrary/thing/stuff"],t);else{var r="object"==typeof exports?t(require("somelibrary/thing/stuff")):t(e["somelibrary/thing/stuff"]);for(var o in r)("object"==typeof exports?exports:e)[o]=r[o]}}(globalThis,e=>(()=>{"use strict";var t={173(t){t.exports=e}},r={};function o(e){var s=r[e];if(void 0!==s)return s.exports;var n=r[e]={exports:{}};return t[e](n,n.exports,o),n.exports}o.n=e=>{var t=e&&e.__esModule?()=>e.default:()=>e;return o.d(t,{a:t}),t},o.d=(e,t,r)=>{var s=(t,r)=>{for(var s in t)o.o(t,s)&&!o.o(e,s)&&Object.defineProperty(e,s,{enumerable:!0,[r]:t[s]})};s(t,"get"),s(r,"value")},o.o=(e,t)=>Object.prototype.hasOwnProperty.call(e,t),o.r=e=>{Object.defineProperties(e,{[Symbol.toStringTag]:{value:"Module"},__esModule:{value:!0}})};var s={};o.r(s),o.d(s,{default:()=>l});var n=o(173),i=o.n(n);class a extends React.Component{handleClick=()=>{this.setState({hey:!0})};render(){return React.createElement("div",{onClick:this.handleClick},"Hey ",this.state.hey)}}class l{constructor(){console.log("init class")}method(){console.log(a,i())}}return s})());
 //# sourceMappingURL=myBundle.min.js.map"
 `;
 
@@ -133,49 +133,44 @@ exports[`Compiles JavaScript with rspack overrides 2`] = `
 
       }
 
-      })(self, function() {
-          return (function() {
+      })(globalThis, () => {
+          return (() => {
 "use strict";
 // The require scope
 var __webpack_require__ = {};
 
 // webpack/runtime/define_property_getters
-!function() {
-__webpack_require__.d = function(exports, getters, values) {
-	var define = function(defs, kind) {
+(() => {
+__webpack_require__.d = (exports, getters, values) => {
+	var define = (defs, kind) => {
 		for(var key in defs) {
 			if(__webpack_require__.o(defs, key) && !__webpack_require__.o(exports, key)) {
-				var descriptor = { enumerable: true };
-				descriptor[kind] = defs[key];
-				Object.defineProperty(exports, key, descriptor);
+				Object.defineProperty(exports, key, { enumerable: true, [kind]: defs[key] });
 			}
 		}
 	};
 	define(getters, "get");
 	define(values, "value");
 };
-}();
+})();
 // webpack/runtime/has_own_property
-!function() {
-__webpack_require__.o = function(obj, prop) { return Object.prototype.hasOwnProperty.call(obj, prop); }
-}();
+(() => {
+__webpack_require__.o = (obj, prop) => (Object.prototype.hasOwnProperty.call(obj, prop))
+})();
 // webpack/runtime/make_namespace_object
-!function() {
+(() => {
 // define __esModule on exports
-__webpack_require__.r = function(exports) {
-	if(typeof Symbol !== 'undefined' && Symbol.toStringTag) {
-		Object.defineProperty(exports, Symbol.toStringTag, { value: 'Module' });
-	}
-	Object.defineProperty(exports, '__esModule', { value: true });
+__webpack_require__.r = (exports) => {
+	Object.defineProperties(exports, { [Symbol.toStringTag]: { value: 'Module' }, __esModule: { value: true } });
 };
-}();
+})();
 var __webpack_exports__ = {};
 // ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
 
 // EXPORTS
 __webpack_require__.d(__webpack_exports__, {
-  "default": function() { return /* binding */ newStuff; }
+  "default": () => (/* binding */ newStuff)
 });
 
 ;// CONCATENATED MODULE: ./js/Component.js
@@ -242,7 +237,7 @@ chunk (runtime: default) myBundle.min.js (default) ___ KiB (javascript) ___ KiB 
 `;
 
 exports[`Creates profiles 2`] = `
-"!function(e,t){if("object"==typeof exports&&"object"==typeof module)module.exports=t();else if("function"==typeof define&&define.amd)define([],t);else{var o=t();for(var n in o)("object"==typeof exports?exports:e)[n]=o[n]}}(self,function(){return function(){"use strict";var e={};e.d=function(t,o,n){var r=function(o,n){for(var r in o)if(e.o(o,r)&&!e.o(t,r)){var i={enumerable:!0};i[n]=o[r],Object.defineProperty(t,r,i)}};r(o,"get"),r(n,"value")},e.o=function(e,t){return Object.prototype.hasOwnProperty.call(e,t)},e.r=function(e){"u">typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})};var t={};e.r(t),e.d(t,{default:function(){return n}});class o extends React.Component{handleClick=()=>{this.setState({hey:!0})};render(){return React.createElement("div",{onClick:this.handleClick},"Hey ",this.state.hey)}}class n{constructor(){console.log("init class")}method(){console.log(o)}}return t}()});
+"!function(e,t){if("object"==typeof exports&&"object"==typeof module)module.exports=t();else if("function"==typeof define&&define.amd)define([],t);else{var o=t();for(var r in o)("object"==typeof exports?exports:e)[r]=o[r]}}(globalThis,()=>(()=>{"use strict";var e={};e.d=(t,o,r)=>{var l=(o,r)=>{for(var l in o)e.o(o,l)&&!e.o(t,l)&&Object.defineProperty(t,l,{enumerable:!0,[r]:o[l]})};l(o,"get"),l(r,"value")},e.o=(e,t)=>Object.prototype.hasOwnProperty.call(e,t),e.r=e=>{Object.defineProperties(e,{[Symbol.toStringTag]:{value:"Module"},__esModule:{value:!0}})};var t={};e.r(t),e.d(t,{default:()=>r});class o extends React.Component{handleClick=()=>{this.setState({hey:!0})};render(){return React.createElement("div",{onClick:this.handleClick},"Hey ",this.state.hey)}}class r{constructor(){console.log("init class")}method(){console.log(o)}}return t})());
 //# sourceMappingURL=myBundle.min.js.map"
 `;
 
@@ -272,7 +267,7 @@ chunk (runtime: default) myBundle.min.js (default) ___ KiB (javascript) ___ KiB 
 `;
 
 exports[`Deduplicates helpers 2`] = `
-"!function(e,t){if("object"==typeof exports&&"object"==typeof module)module.exports=t();else if("function"==typeof define&&define.amd)define([],t);else{var n=t();for(var o in n)("object"==typeof exports?exports:e)[o]=n[o]}}(self,function(){return function(){"use strict";var e={};e.d=function(t,n,o){var r=function(n,o){for(var r in n)if(e.o(n,r)&&!e.o(t,r)){var i={enumerable:!0};i[o]=n[r],Object.defineProperty(t,r,i)}};r(n,"get"),r(o,"value")},e.o=function(e,t){return Object.prototype.hasOwnProperty.call(e,t)},e.r=function(e){"u">typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})};var t={};e.r(t),e.d(t,{default:function(){return r}});class n extends React.Component{handleClick=()=>{this.setState({hey:!0})};render(){return React.createElement("div",{onClick:this.handleClick},"Hey ",this.state.hey)}}class o extends React.Component{handleClick=()=>{this.setState({hey:!0})};render(){return React.createElement("div",{onClick:this.handleClick},"Hey ",this.state.hey)}}class r{constructor(){console.log("init class")}method(){console.log(n,o)}}return t}()});
+"!function(e,t){if("object"==typeof exports&&"object"==typeof module)module.exports=t();else if("function"==typeof define&&define.amd)define([],t);else{var o=t();for(var r in o)("object"==typeof exports?exports:e)[r]=o[r]}}(globalThis,()=>(()=>{"use strict";var e={};e.d=(t,o,r)=>{var n=(o,r)=>{for(var n in o)e.o(o,n)&&!e.o(t,n)&&Object.defineProperty(t,n,{enumerable:!0,[r]:o[n]})};n(o,"get"),n(r,"value")},e.o=(e,t)=>Object.prototype.hasOwnProperty.call(e,t),e.r=e=>{Object.defineProperties(e,{[Symbol.toStringTag]:{value:"Module"},__esModule:{value:!0}})};var t={};e.r(t),e.d(t,{default:()=>n});class o extends React.Component{handleClick=()=>{this.setState({hey:!0})};render(){return React.createElement("div",{onClick:this.handleClick},"Hey ",this.state.hey)}}class r extends React.Component{handleClick=()=>{this.setState({hey:!0})};render(){return React.createElement("div",{onClick:this.handleClick},"Hey ",this.state.hey)}}class n{constructor(){console.log("init class")}method(){console.log(o,r)}}return t})());
 //# sourceMappingURL=myBundle.min.js.map"
 `;
 
@@ -302,7 +297,7 @@ chunk (runtime: default) myBundle.min.js (default) ___ KiB (javascript) ___ KiB 
 `;
 
 exports[`Does not transpile on modern browsers 2`] = `
-"!function(e,t){if("object"==typeof exports&&"object"==typeof module)module.exports=t();else if("function"==typeof define&&define.amd)define([],t);else{var o=t();for(var n in o)("object"==typeof exports?exports:e)[n]=o[n]}}(self,function(){return function(){"use strict";var e={};e.d=function(t,o,n){var r=function(o,n){for(var r in o)if(e.o(o,r)&&!e.o(t,r)){var i={enumerable:!0};i[n]=o[r],Object.defineProperty(t,r,i)}};r(o,"get"),r(n,"value")},e.o=function(e,t){return Object.prototype.hasOwnProperty.call(e,t)},e.r=function(e){"u">typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})};var t={};e.r(t),e.d(t,{default:function(){return n}});class o extends React.Component{handleClick=()=>{this.setState({hey:!0})};render(){return React.createElement("div",{onClick:this.handleClick},"Hey ",this.state.hey)}}class n{constructor(){console.log("init class")}method(){console.log(o)}}return t}()});
+"!function(e,t){if("object"==typeof exports&&"object"==typeof module)module.exports=t();else if("function"==typeof define&&define.amd)define([],t);else{var o=t();for(var r in o)("object"==typeof exports?exports:e)[r]=o[r]}}(globalThis,()=>(()=>{"use strict";var e={};e.d=(t,o,r)=>{var l=(o,r)=>{for(var l in o)e.o(o,l)&&!e.o(t,l)&&Object.defineProperty(t,l,{enumerable:!0,[r]:o[l]})};l(o,"get"),l(r,"value")},e.o=(e,t)=>Object.prototype.hasOwnProperty.call(e,t),e.r=e=>{Object.defineProperties(e,{[Symbol.toStringTag]:{value:"Module"},__esModule:{value:!0}})};var t={};e.r(t),e.d(t,{default:()=>r});class o extends React.Component{handleClick=()=>{this.setState({hey:!0})};render(){return React.createElement("div",{onClick:this.handleClick},"Hey ",this.state.hey)}}class r{constructor(){console.log("init class")}method(){console.log(o)}}return t})());
 //# sourceMappingURL=myBundle.min.js.map"
 `;
 
@@ -333,7 +328,7 @@ chunk (runtime: default) myBundle.min.js (default) ___ KiB (javascript) ___ KiB 
 `;
 
 exports[`Enables the React Compiler 2`] = `
-"!function(e,t){if("object"==typeof exports&&"object"==typeof module)module.exports=t(require("react/compiler-runtime"));else if("function"==typeof define&&define.amd)define(["react/compiler-runtime"],t);else{var r="object"==typeof exports?t(require("react/compiler-runtime")):t(e["react/compiler-runtime"]);for(var o in r)("object"==typeof exports?exports:e)[o]=r[o]}}(self,function(e){return function(){"use strict";var t={952:function(t){t.exports=e}},r={};function o(e){var n=r[e];if(void 0!==n)return n.exports;var i=r[e]={exports:{}};return t[e](i,i.exports,o),i.exports}o.r=function(e){"u">typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})};var n={};o.r(n);var i=o(952);function u(e){return React.createElement("li",{key:e},e)}return n.default=function(e){let t,r,o,n,c=(0,i.c)(9),{name:l,items:a}=e;return c[0]!==l?(t=React.createElement("h1",null,"Hello ",l),c[0]=l,c[1]=t):t=c[1],c[2]!==a?(r=a.map(u),c[2]=a,c[3]=r):r=c[3],c[4]!==r?(o=React.createElement("ul",null,r),c[4]=r,c[5]=o):o=c[5],c[6]!==t||c[7]!==o?(n=React.createElement("div",null,t,o),c[6]=t,c[7]=o,c[8]=n):n=c[8],n},n}()});
+"!function(e,t){if("object"==typeof exports&&"object"==typeof module)module.exports=t(require("react/compiler-runtime"));else if("function"==typeof define&&define.amd)define(["react/compiler-runtime"],t);else{var r="object"==typeof exports?t(require("react/compiler-runtime")):t(e["react/compiler-runtime"]);for(var o in r)("object"==typeof exports?exports:e)[o]=r[o]}}(globalThis,e=>(()=>{"use strict";var t={952(t){t.exports=e}},r={};function o(e){var n=r[e];if(void 0!==n)return n.exports;var l=r[e]={exports:{}};return t[e](l,l.exports,o),l.exports}o.d=(e,t,r)=>{var n=(t,r)=>{for(var n in t)o.o(t,n)&&!o.o(e,n)&&Object.defineProperty(e,n,{enumerable:!0,[r]:t[n]})};n(t,"get"),n(r,"value")},o.o=(e,t)=>Object.prototype.hasOwnProperty.call(e,t),o.r=e=>{Object.defineProperties(e,{[Symbol.toStringTag]:{value:"Module"},__esModule:{value:!0}})};var n={};o.r(n);var l=o(952);function a(e){return React.createElement("li",{key:e},e)}return o.d(n,{},{default:function(e){let t,r,o,n,i=(0,l.c)(9),{name:c,items:u}=e;return i[0]!==c?(t=React.createElement("h1",null,"Hello ",c),i[0]=c,i[1]=t):t=i[1],i[2]!==u?(r=u.map(a),i[2]=u,i[3]=r):r=i[3],i[4]!==r?(o=React.createElement("ul",null,r),i[4]=r,i[5]=o):o=i[5],i[6]!==t||i[7]!==o?(n=React.createElement("div",null,t,o),i[6]=t,i[7]=o,i[8]=n):n=i[8],n}}),n})());
 //# sourceMappingURL=myBundle.min.js.map"
 `;
 
